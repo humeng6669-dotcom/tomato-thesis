@@ -1,0 +1,1 @@
+{"growth_stage":"苗期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":0,"ripening_ratio":0.0},"evidence":["植株为小型幼苗，叶片未出现明显花果结构，符合苗期特征"],"unknowns":[]}

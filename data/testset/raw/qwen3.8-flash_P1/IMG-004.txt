@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "结果期",
+  "leaf": "背景可见少量叶片，主体为茎干和果穗",
+  "flower_count": 0,
+  "fruit": 3
+}
+```

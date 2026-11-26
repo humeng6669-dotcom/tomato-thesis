@@ -1,0 +1,1 @@
+{"growth_stage":"采收期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":25,"ripening_ratio":1.0},"evidence":["画面中存在一整串果实，且该串中红色果实占比≥50%"],"unknowns":[]}

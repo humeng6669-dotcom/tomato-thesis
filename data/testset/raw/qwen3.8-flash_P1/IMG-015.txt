@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "结果成熟期",
+  "leaf": "生长旺盛，叶色浓绿",
+  "flower_count": 0,
+  "fruit": 10
+}
+```

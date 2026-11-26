@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "营养生长期（幼苗期）",
+  "leaf": "深绿色，羽状复叶，表面有绒毛，长势健康",
+  "flower_count": 0,
+  "fruit": 0
+}
+```

@@ -1,0 +1,6 @@
+{
+  "growth_stage": "幼果膨大期",
+  "leaf": "深绿色，羽状复叶，生长旺盛",
+  "flower_count": 0,
+  "fruit": 5
+}

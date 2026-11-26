@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "结果期",
+  "leaf": "深绿色，多数叶片健康，下部有少量老叶发黄枯萎",
+  "flower_count": 0,
+  "fruit": 19
+}
+```

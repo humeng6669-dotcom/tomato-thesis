@@ -1,0 +1,7 @@
+﻿secrets/
+app/.venv/
+__pycache__/
+*.pyc
+app/data/tomato.db
+07_毕业论文_完整初稿.docx
+05_测试小集_人工标注表_v3_复核前.xlsx

@@ -1,0 +1,4 @@
+{
+  "growth_point": "生长点",
+  "fruit": "fruit"
+}

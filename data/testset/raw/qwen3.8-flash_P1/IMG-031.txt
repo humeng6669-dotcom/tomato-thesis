@@ -1,0 +1,6 @@
+{
+  "growth_stage": "结果成熟期",
+  "leaf": "背景可见少量模糊叶片，植株主要部分为茎秆和果实",
+  "flower_count": 0,
+  "fruit": 5
+}

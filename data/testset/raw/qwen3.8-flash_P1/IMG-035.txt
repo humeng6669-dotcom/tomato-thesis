@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "幼苗期",
+  "leaf": "可见多片真叶，部分叶片有轻微黄化或斑纹",
+  "flower_count": 0,
+  "fruit": 0
+}
+```

@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":22,"ripening_ratio":0.18},"evidence":["植株挂有大量果实，果实处于不同成熟阶段，以绿色为主，部分果实开始转色（棕褐色）"],"unknowns":[]}

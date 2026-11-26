@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "结果期",
+  "leaf": "图中未见明显叶片，主要展示果穗",
+  "flower_count": 0,
+  "fruit": "大量成熟的红色果实"
+}
+```

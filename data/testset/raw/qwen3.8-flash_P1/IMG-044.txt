@@ -1,0 +1,12 @@
+{
+  "growth_stage": "结果期（果实膨大—转色—成熟，多穗并存，已进入采收初期）",
+  "leaf": "羽状复叶，叶缘锯齿清晰；叶色由深绿到黄绿，部分老叶偏黄（光照/养分转移所致），未见明显病斑或虫伤；主茎粗壮、绒毛发达，顶端生长点活跃（可见卷曲嫩梢），吊蔓栽培，营养生长与生殖生长同步进行",
+  "flower_count": 0,
+  "fruit": {
+    "in_focus_cluster_total": 8,
+    "ripe_red": 1,
+    "turning_brown": 1,
+    "green_unripe": 6,
+    "background_blurred": "多穗虚化果实，未纳入精确计数"
+  }
+}

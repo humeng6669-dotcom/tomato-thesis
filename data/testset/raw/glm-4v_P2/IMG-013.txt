@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":6,"ripening_ratio":0.33},"evidence":["植株上挂有多个横径不小于2cm的果实，果实处于不同成熟阶段（绿色、转色、红色）"],"unknowns":[]}

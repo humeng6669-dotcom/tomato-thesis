@@ -1,0 +1,6 @@
+{
+  "growth_stage": "结果期",
+  "leaf": "深绿色，长势良好",
+  "flower_count": 0,
+  "fruit": 3
+}

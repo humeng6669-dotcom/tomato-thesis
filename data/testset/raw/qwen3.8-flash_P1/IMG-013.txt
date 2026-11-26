@@ -1,0 +1,6 @@
+{
+  "growth_stage": "结果期",
+  "leaf": "部分叶片出现黄斑",
+  "flower_count": 0,
+  "fruit": 11
+}

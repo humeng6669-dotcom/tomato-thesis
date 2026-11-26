@@ -1,0 +1,6 @@
+{
+  "growth_stage": "开花期",
+  "leaf": "正常",
+  "flower_count": 4,
+  "fruit": 0
+}

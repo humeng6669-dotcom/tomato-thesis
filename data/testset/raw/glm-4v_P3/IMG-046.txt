@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":18,"ripening_ratio":0.33},"evidence":["画面中存在多串番茄果实，果实横径均不小于2cm，可见红果、转色果与青果混合分布，红果占比约33%"],"unknowns":[]}

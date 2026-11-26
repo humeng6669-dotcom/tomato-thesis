@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":4,"ripening_ratio":0.25},"evidence":["画面中可见多颗横径不小于2cm的果实，包括红色、转色（橙黄）及绿色果实，处于结果期；红果占比不足50%，未达采收期判定标准"],"unknowns":[]}

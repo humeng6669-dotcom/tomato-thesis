@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":7,"ripening_ratio":0.29},"evidence":["植株有成熟叶片，可见多串果实，果实横径均≥2cm，包含绿色、转色及红色果实，红色果实占比约29%"],"unknowns":[]}

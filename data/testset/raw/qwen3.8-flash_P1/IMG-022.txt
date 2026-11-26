@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "苗期",
+  "leaf": "羽状复叶，左下角叶片可见潜叶蝇危害痕迹",
+  "flower_count": 0,
+  "fruit": 0
+}
+```

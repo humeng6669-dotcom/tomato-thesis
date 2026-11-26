@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "开花期",
+  "leaf": "羽状复叶，边缘锯齿明显，叶色正常翠绿",
+  "flower_count": 4,
+  "fruit": 0
+}
+```

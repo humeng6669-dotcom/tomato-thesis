@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":2,"ripening_ratio":0.5},"evidence":["可见2个横径不小于2cm的果实，果实处于青黄转色阶段，未达到采收期判定标准"],"unknowns":[]}

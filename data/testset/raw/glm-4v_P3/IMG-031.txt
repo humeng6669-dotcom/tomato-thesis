@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":5,"ripening_ratio":1.0},"evidence":["画面中可见一串清晰果实，果实横径均不小于2cm，均为明显红色，符合结果期果实特征"],"unknowns":[]}

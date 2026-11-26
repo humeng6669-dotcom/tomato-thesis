@@ -1,0 +1,1 @@
+{"growth_stage":"开花期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":3,"fruit":{"count_est":0,"ripening_ratio":0.0},"evidence":["植株有黄色花朵，无清晰可见横径≥2cm的果实"],"unknowns":[]}

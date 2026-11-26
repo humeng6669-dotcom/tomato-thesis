@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":3,"ripening_ratio":0.0},"evidence":["可见3个横径不小于2cm的青果，无红色或转色果实"],"unknowns":[]}

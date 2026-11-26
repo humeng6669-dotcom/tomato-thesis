@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "初花期",
+  "leaf": "羽状复叶",
+  "flower_count": 5,
+  "fruit": 0
+}
+```

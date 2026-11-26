@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":6,"ripening_ratio":0.17},"evidence":["可见多颗横径≥2cm的果实，其中1颗明显红色，其余为绿色或转色果实，无整串果实中红色/转色占比≥50%的情况"],"unknowns":[]}

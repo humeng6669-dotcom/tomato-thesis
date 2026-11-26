@@ -1,0 +1,8 @@
+```json
+{
+  "growth_stage": "苗期",
+  "leaf": "绿色，卵形，部分叶尖微黄",
+  "flower_count": 0,
+  "fruit": 0
+}
+```

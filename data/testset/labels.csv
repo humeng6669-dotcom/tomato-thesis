@@ -1,0 +1,47 @@
+﻿image_id,file,original,path,stage,yellowing,level,fruit_count,width,height,source,author
+IMG-001,IMG-001.jpg,train/images/IMG_20191215_110911.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-001.jpg,结果期,正常,0,1,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-002,IMG-002.jpg,train/images/IMG_1012.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-002.jpg,结果期,正常,0,2,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-003,IMG-003.jpg,train/images/IMG_20191215_112616.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-003.jpg,结果期,正常,0,4,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-004,IMG-004.jpg,train/images/IMG_20191215_111510.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-004.jpg,结果期,正常,0,2,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-005,IMG-005.jpg,train/images/IMG_20191215_111403.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-005.jpg,结果期,正常,0,4,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-006,IMG-006.jpg,train/images/IMG_20191215_112317.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-006.jpg,结果期,正常,0,3,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-007,IMG-007.jpg,train/images/IMG_20191215_111316.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-007.jpg,结果期,正常,0,4,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-008,IMG-008.jpg,train/images/IMG_1251.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-008.jpg,结果期,正常,0,2,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-009,IMG-009.jpg,train/images/IMG_1008.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-009.jpg,结果期,正常,0,2,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-010,IMG-010.jpg,train/images/IMG_1100.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-010.jpg,结果期,正常,0,1,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-011,IMG-011.jpg,train/images/IMG_20191215_111507.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-011.jpg,结果期,正常,0,2,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-012,IMG-012.jpg,train/images/IMG_20191215_111320.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-012.jpg,结果期,正常,0,2,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-013,IMG-013.jpg,train/images/IMG_1065.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-013.jpg,结果期,正常,0,3,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-014,IMG-014.jpg,train/images/IMG_20191215_111342.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-014.jpg,结果期,正常,0,3,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-015,IMG-015.jpg,train/images/IMG_20191215_111110.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-015.jpg,结果期,正常,0,4,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-016,IMG-016.jpg,train/images/IMG_1182.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-016.jpg,结果期,正常,0,4,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-017,IMG-017.jpg,train/images/IMG_1189.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-017.jpg,结果期,正常,0,5,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-018,IMG-018.jpg,train/images/IMG_1016.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-018.jpg,结果期,正常,0,2,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-019,IMG-019.jpg,train/images/IMG_20191215_111419_1.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-019.jpg,结果期,正常,0,3,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-020,IMG-020.jpg,Tomato_Plant_Stages_Dataset/Stage1_Early_Vegetative/1709272861491.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-020.jpg,苗期,正常,0,0,1280,961,Kaggle: arjunsudheer326/tomato-plant-stages-dataset,CC BY-NC-SA 4.0
+IMG-021,IMG-021.jpg,Tomato_Plant_Stages_Dataset/Stage1_Early_Vegetative/1709272861680.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-021.jpg,苗期,正常,0,0,1280,961,Kaggle: arjunsudheer326/tomato-plant-stages-dataset,CC BY-NC-SA 4.0
+IMG-022,IMG-022.jpg,Tomato_Plant_Stages_Dataset/Stage1_Early_Vegetative/1709272861647.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-022.jpg,苗期,正常,0,0,1280,961,Kaggle: arjunsudheer326/tomato-plant-stages-dataset,CC BY-NC-SA 4.0
+IMG-023,IMG-023.jpg,Tomato_Plant_Stages_Dataset/Stage1_Early_Vegetative/photo_2024-02-15_16-23-28 (2).jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-023.jpg,苗期,正常,0,0,961,1280,Kaggle: arjunsudheer326/tomato-plant-stages-dataset,CC BY-NC-SA 4.0
+IMG-024,IMG-024.jpg,tomato-flower/train/images/dark_IMG_1006090919_jpg.rf.78bc8c73bbc0f16d280f33de5962f652.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-024.jpg,开花期,正常,0,0,640,640,Kaggle: jawadulkarim117/tomato-flower-3-class,MIT
+IMG-025,IMG-025.jpg,tomato-flower/train/images/270_IMG_30094411_jpg.rf.ef8db00459733d37d9b51f4d4d6e9fe7.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-025.jpg,开花期,正常,0,0,640,640,Kaggle: jawadulkarim117/tomato-flower-3-class,MIT
+IMG-026,IMG-026.jpg,pexels-31677155,D:\deepseek\tomato-thesis-kit\data\testset\IMG-026.jpg,苗期,正常,0,0,960,1280,Pexels,Jonathan David / Pexels License
+IMG-027,IMG-027.jpg,pexels-15218756,D:\deepseek\tomato-thesis-kit\data\testset\IMG-027.jpg,开花期,正常,0,0,851,1280,Pexels,Edvin Gál / Pexels License
+IMG-028,IMG-028.jpg,pexels-33658834,D:\deepseek\tomato-thesis-kit\data\testset\IMG-028.jpg,结果期,正常,0,4,1280,853,Pexels,Semiha HASTAŞ / Pexels License
+IMG-029,IMG-029.jpg,pexels-28248970,D:\deepseek\tomato-thesis-kit\data\testset\IMG-029.jpg,结果期,正常,0,1,853,1280,Pexels,Emre Gencer / Pexels License
+IMG-030,IMG-030.jpg,pexels-5479393,D:\deepseek\tomato-thesis-kit\data\testset\IMG-030.jpg,采收期,严重黄化,3,-1,1280,853,Pexels,Yan Krukau / Pexels License
+IMG-031,IMG-031.jpg,pexels-6342172,D:\deepseek\tomato-thesis-kit\data\testset\IMG-031.jpg,采收期,未标注,-1,5,1280,853,Pexels,ROMAN ODINTSOV / Pexels License
+IMG-032,IMG-032.jpg,pexels-34641039,D:\deepseek\tomato-thesis-kit\data\testset\IMG-032.jpg,采收期,未标注,-1,-1,853,1280,Pexels,Amar Preciado / Pexels License
+IMG-033,IMG-033.jpg,pexels-38329658,D:\deepseek\tomato-thesis-kit\data\testset\IMG-033.jpg,采收期,正常,0,12,853,1280,Pexels,Robin Heidrich / Pexels License
+IMG-034,IMG-034.jpg,Tomato_Plant_Stages_Dataset/Stage1_Early_Vegetative/1709272861621.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-034.jpg,苗期,正常,0,0,961,1280,Kaggle: arjunsudheer326/tomato-plant-stages-dataset,CC BY-NC-SA 4.0
+IMG-035,IMG-035.jpg,Tomato_Plant_Stages_Dataset/Stage1_Early_Vegetative/1709272861427.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-035.jpg,苗期,正常,0,0,961,1280,Kaggle: arjunsudheer326/tomato-plant-stages-dataset,CC BY-NC-SA 4.0
+IMG-036,IMG-036.jpg,Tomato_Plant_Stages_Dataset/Stage1_Early_Vegetative/1709272861470.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-036.jpg,苗期,正常,0,0,961,1280,Kaggle: arjunsudheer326/tomato-plant-stages-dataset,CC BY-NC-SA 4.0
+IMG-037,IMG-037.jpg,tomato-flower/train/images/dark_IMG_08115931_jpg.rf.391ce9b249bd44fc3dc84c50f6026d62.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-037.jpg,开花期,正常,0,0,640,640,Kaggle: jawadulkarim117/tomato-flower-3-class,MIT
+IMG-038,IMG-038.jpg,tomato-flower/train/images/IMG_3333_JPG.rf.f881639dde0c2407260960c877f7ceda.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-038.jpg,开花期,正常,0,0,640,640,Kaggle: jawadulkarim117/tomato-flower-3-class,MIT
+IMG-039,IMG-039.jpg,tomato-flower/train/images/dark_270_IMG_21095053_jpg.rf.989f77dcd24a46fe0dc113f511d82531.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-039.jpg,开花期,正常,0,0,640,640,Kaggle: jawadulkarim117/tomato-flower-3-class,MIT
+IMG-040,IMG-040.jpg,tomato-flower/train/images/270_IMG_30094324_jpg.rf.25ff0f66b4591b77cb8f715c71b94046.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-040.jpg,开花期,正常,0,0,640,640,Kaggle: jawadulkarim117/tomato-flower-3-class,MIT
+IMG-041,IMG-041.jpg,tomato-flower/train/images/90_IMG_09101840_jpg.rf.342337e94cd7ebec30f7eaabc6c24adb.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-041.jpg,开花期,正常,0,0,640,640,Kaggle: jawadulkarim117/tomato-flower-3-class,MIT
+IMG-042,IMG-042.jpg,train/images/IMG_20191215_112907.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-042.jpg,采收期,正常,0,7,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-043,IMG-043.jpg,train/images/IMG_20191215_110638.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-043.jpg,采收期,正常,0,5,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-044,IMG-044.jpg,train/images/IMG_1200.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-044.jpg,采收期,正常,0,4,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-045,IMG-045.jpg,train/images/IMG_20191215_111349.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-045.jpg,采收期,正常,0,7,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0
+IMG-046,IMG-046.jpg,train/images/IMG_20191215_112352.jpg,D:\deepseek\tomato-thesis-kit\data\testset\IMG-046.jpg,采收期,正常,0,9,960,1280,Kaggle: nexuswho/laboro-tomato,CC BY-NC-SA 4.0

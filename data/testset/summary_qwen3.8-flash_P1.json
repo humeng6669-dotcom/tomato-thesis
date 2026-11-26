@@ -1,0 +1,17 @@
+{
+  "model": "qwen3.8-flash",
+  "prompt": "P1",
+  "mock": false,
+  "n": 46,
+  "json_ok_rate": 0.0,
+  "stage_accuracy": 0.0,
+  "fruit_mae": null,
+  "level_mae": null,
+  "avg_latency_ms": 11176.1,
+  "per_stage_accuracy": {
+    "苗期": 0.0,
+    "开花期": 0.0,
+    "结果期": 0.0,
+    "采收期": 0.0
+  }
+}

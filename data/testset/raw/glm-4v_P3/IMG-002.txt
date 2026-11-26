@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":5,"ripening_ratio":0.2},"evidence":["植株有多个横径≥2cm的果实，包括青果、转色果和红果，处于结果阶段"],"unknowns":[]}

@@ -1,0 +1,17 @@
+{
+  "model": "glm-4v",
+  "prompt": "P2",
+  "mock": false,
+  "n": 46,
+  "json_ok_rate": 1.0,
+  "stage_accuracy": 0.8696,
+  "fruit_mae": 1.927,
+  "level_mae": 0.023,
+  "avg_latency_ms": 3657.7,
+  "per_stage_accuracy": {
+    "苗期": 1.0,
+    "开花期": 1.0,
+    "结果期": 1.0,
+    "采收期": 0.0
+  }
+}

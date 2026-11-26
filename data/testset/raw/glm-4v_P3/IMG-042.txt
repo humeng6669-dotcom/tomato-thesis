@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":8,"ripening_ratio":0.375},"evidence":["画面中存在多串果实，其中红色果实占比约37.5%（3个红色果实，5个青果/转色果），未达到采收期红果占比≥50%的标准"],"unknowns":[]}

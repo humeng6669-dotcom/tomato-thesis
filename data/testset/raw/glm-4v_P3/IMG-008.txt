@@ -1,0 +1,1 @@
+{"growth_stage":"结果期","stage_confidence":0.9,"leaf":{"yellowing":"无","curl":false,"lesions":false,"severity":0},"flower_count":0,"fruit":{"count_est":9,"ripening_ratio":0.22},"evidence":["画面中存在多串果实，其中一串有2个转色果实（橙红色）和7个青果，另一串有4个红色果实和1个转色果实，整体以青果为主，符合结果期特征"],"unknowns":[]}
